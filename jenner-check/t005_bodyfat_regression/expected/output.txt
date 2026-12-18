@@ -1,0 +1,30 @@
+                                           Regression of % Body Fat on Weight      04:31 Friday, December 18, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: PctBodyFat2                                             
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF    Squares     Square   F Value    Pr > F
+                          ---------------  --------  ---------  ---------  --------  --------
+                          Model                   1  219.18452  219.18452     32.20    <.0001
+                          Error                  38  258.63323    6.80614                    
+                          Corrected Total        39  477.81775                               
+
+                               Root MSE             2.60886    R-Square            0.4587
+                               Dependent Mean      20.68250    Adj R-Sq            0.4445
+                               Coeff Var           12.61384
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    4.61214   2.86174      1.61    0.1153
+                              Weight            1    0.09196   0.01621      5.67    <.0001
+

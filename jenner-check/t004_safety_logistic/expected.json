@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-18T04:31:55.113371Z",
+  "_captured_run_id": "r_c66f629862e44533a7d4d9651faa888e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set STAT1.SAFETY has 80 observations and 5 variables.",
+    "NOTE: PROCEDURE LOGISTIC used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

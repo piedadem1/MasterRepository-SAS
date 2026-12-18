@@ -1,0 +1,81 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Mock stand-in for STAT1.safety (the course library is not in the repo): 80 deterministic rows */
+5          libname STAT1 ".";
+NOTE: Libref STAT1 was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_f9b108b846344c238e4ac01f4e581402
+6          data STAT1.safety;
+7              do i = 1 to 80;
+8                  Region = ifc(mod(i,3)=0, 'Asia', ifc(mod(i,3)=1, 'N America', 'Europe'));
+9                  Size = 1 + mod(floor(i/3), 3);
+10                 Type = ifc(mod(i,4)=0, 'Large', ifc(mod(i,4)=1, 'Small', 'Medium'));
+11                 Weight = round(2.0 + mod(i*7,13)/4, 0.01);
+12                 Unsafe = (mod(i*i + i, 7) < 3 + (Region = 'Asia'));
+13                 output;
+14             end;
+15             drop i;
+16         run;
+
+NOTE: The data set STAT1.SAFETY has 80 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         /*Association between Unsafe and Region*/  /*Part A*/
+19         ods graphics off;
+NOTE: ODS Graphics is OFF.
+20         proc freq data=STAT1.safety;
+21             tables Unsafe Type Region Size;
+22             title "Safety Data Frequencies";
+23         run;
+NOTE: There were 80 observations read from the data set STAT1.SAFETY.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+26
+27         /*Part B*/
+28         proc format;
+29            value safefmt 0='Average or Above'
+30                          1='Below Average';
+31         run;
+NOTE: Format SAFEFMT has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33         proc freq data=STAT1.safety;
+34             tables Region*Unsafe / expected chisq relrisk;
+35             format Unsafe safefmt.;
+36             title "Association between Unsafe and Region";
+37         run;
+NOTE: There were 80 observations read from the data set STAT1.SAFETY.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39         /*Part C*/
+40         proc freq data=STAT1.safety;
+41             tables Size*Unsafe / chisq measures cl;
+42             format Unsafe safefmt.;
+43             title "Association between Unsafe and Size";
+44         run;
+NOTE: There were 80 observations read from the data set STAT1.SAFETY.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,31 @@
+                                German Grammar Training, Comparing Treatment to Control                                1
+                                                                                   04:31 Friday, December 18, 2026
+
+                                                  The TTEST Procedure
+                                                   Variable:  Change
+
+                 Group       Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 Control                          15    3.7667    3.2834    0.8478   -1.9000    9.5000
+                 Treatment                        15    6.0333    3.2834    0.8478    1.3000   11.3000
+                 Diff (1-2)  Pooled                    -2.2667    3.2834    1.1989                    
+                 Diff (1-2)  Satterthwaite             -2.2667              1.1989                    
+
+                 Group       Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 Control                      3.7667    1.9484    5.5850    3.2834    2.4039    5.1783
+                 Treatment                    6.0333    4.2150    7.8516    3.2834    2.4039    5.1783
+                 Diff (1-2)  Pooled          -2.2667   -4.7226    0.1893    3.2834    2.6057    4.4407
+                 Diff (1-2)  Satterthwaite   -2.2667   -4.7226    0.1893                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            28     -1.89    0.0691
+                                 Satterthwaite  Unequal          28     -1.89    0.0691
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        14        14      1.00    1.0000
+

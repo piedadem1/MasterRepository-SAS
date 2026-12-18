@@ -1,0 +1,72 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Mock stand-in for STAT1.Garlic (the course library is not in the repo): 32 deterministic rows */
+5          libname STAT1 ".";
+NOTE: Libref STAT1 was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_3ba03683ea424081afd4442e8acb11a8
+6          data STAT1.Garlic;
+7              do Fertilizer = 1 to 4;
+8                  do rep = 1 to 8;
+9                      BulbWt = round(0.20 + Fertilizer*0.012 + mod(rep*Fertilizer*5, 7)/100, 0.001);
+10                     output;
+11                 end;
+12             end;
+13             drop rep;
+14         run;
+
+NOTE: The data set STAT1.GARLIC has 32 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16         /*Bulb Weight Differences across Fertilizers*/  /*Part A*/
+17         proc means data=STAT1.Garlic;
+18            var BulbWt;
+19            class Fertilizer;
+20            title 'Descriptive Statistics of BulbWt by Fertilizer';
+21         run;
+NOTE: There were 32 observations read from the data set STAT1.GARLIC.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+22
+23         proc sgplot data=STAT1.Garlic;
+24             vbox BulbWt / category=Fertilizer
+25                           connect=mean;
+26             title "Bulb Weight Differences across Fertilizers";
+27         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.10 seconds
+      
+
+28
+29         title;
+30
+31         /*st102s01.sas*/  /*Part B*/
+32         ods graphics;
+NOTE: ODS Graphics is ON (format=SVG).
+33
+34         proc glm data=STAT1.Garlic plots=diagnostics;
+35             class Fertilizer;
+36             model BulbWt=Fertilizer;
+37             means Fertilizer / hovtest=levene;
+38             title "One-Way ANOVA with Fertilizer as Predictor";
+39         run;
+40         quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42         title;
+43

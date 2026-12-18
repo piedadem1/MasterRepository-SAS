@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_safety_logistic",
+  "source_file": "LOGISTIC MODEL 2 Unsafe equals Weight.sas",
+  "source_blob_sha": "000fac3528ff1f76df078ee33baf7bf3cebc62cd",
+  "source_commit": "3cad022c0c9c1b1669ba1ad89bcbf6aac95162d7",
+  "notes": "Original script appended unchanged after a short mock-data prelude standing in for the STAT1 course library."
+}

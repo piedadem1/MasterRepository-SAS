@@ -1,0 +1,145 @@
+                                                Safety Data Frequencies            04:31 Friday, December 18, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              Unsafe    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   0          35       43.75            35        43.75
+                                   1          45       56.25            80       100.00
+
+                                                                 Cumulative    Cumulative
+                              Type      Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              Large           20       25.00            20        25.00
+                              Medium          40       50.00            60        75.00
+                              Small           20       25.00            80       100.00
+
+                                                                   Cumulative    Cumulative
+                             Region       Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             Asia               26       32.50            26        32.50
+                             Europe             27       33.75            53        66.25
+                             N America          27       33.75            80       100.00
+
+                                                                Cumulative    Cumulative
+                               Size    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                  1          26       32.50            26        32.50
+                                  2          27       33.75            53        66.25
+                                  3          27       33.75            80       100.00
+
+                                         Association between Unsafe and Region     04:31 Friday, December 18, 2026     2
+
+                                                   The FREQ Procedure
+
+                                               Table of Region by Unsafe
+
+                                          Region     Unsafe
+
+                                          Frequency|
+                                          Expected |
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Average |Below Av|  Total
+                                                   |or Above|erage   |
+                                          ---------+--------+--------+
+                                          Asia     |     11 |     15 |     26
+                                                   | 11.375 | 14.625 |
+                                                   |  13.75 |  18.75 |  32.50
+                                                   |  42.31 |  57.69 |
+                                                   |  31.43 |  33.33 |
+                                          ---------+--------+--------+
+                                          Europe   |     12 |     15 |     27
+                                                   | 11.813 | 15.188 |
+                                                   |  15.00 |  18.75 |  33.75
+                                                   |  44.44 |  55.56 |
+                                                   |  34.29 |  33.33 |
+                                          ---------+--------+--------+
+                                          N America|     12 |     15 |     27
+                                                   | 11.813 | 15.188 |
+                                                   |  15.00 |  18.75 |  33.75
+                                                   |  44.44 |  55.56 |
+                                                   |  34.29 |  33.33 |
+                                          ---------+--------+--------+
+                                          Total          35       45       80
+                                                      43.75    56.25   100.00
+
+                                        Statistics for Table of Region by Unsafe
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2      0.0326    0.9839
+                                 Likelihood Ratio Chi-Square    2      0.0326    0.9838
+                                 Mantel-Haenszel Chi-Square     1      0.0240    0.8770
+                                 Phi Coefficient                       0.0202
+                                 Contingency Coefficient               0.0202
+                                 Cramer's V                            0.0202
+
+                                                    Sample Size = 80
+
+
+                                          Association between Unsafe and Size      04:31 Friday, December 18, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                Table of Size by Unsafe
+
+                                          Size      Unsafe
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Average |Below Av|  Total
+                                                   |or Above|erage   |
+                                          ---------+--------+--------+
+                                                 1 |     13 |     13 |     26
+                                                   |  16.25 |  16.25 |  32.50
+                                                   |  50.00 |  50.00 |
+                                                   |  37.14 |  28.89 |
+                                          ---------+--------+--------+
+                                                 2 |     11 |     16 |     27
+                                                   |  13.75 |  20.00 |  33.75
+                                                   |  40.74 |  59.26 |
+                                                   |  31.43 |  35.56 |
+                                          ---------+--------+--------+
+                                                 3 |     11 |     16 |     27
+                                                   |  13.75 |  20.00 |  33.75
+                                                   |  40.74 |  59.26 |
+                                                   |  31.43 |  35.56 |
+                                          ---------+--------+--------+
+                                          Total          35       45       80
+                                                      43.75    56.25   100.00
+
+                                         Statistics for Table of Size by Unsafe
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2      0.6114    0.7366
+                                 Likelihood Ratio Chi-Square    2      0.6093    0.7374
+                                 Mantel-Haenszel Chi-Square     1      0.4499    0.5024
+                                 Phi Coefficient                       0.0874
+                                 Contingency Coefficient               0.0871
+                                 Cramer's V                            0.0874
+
+                                         Statistics for Table of Size by Unsafe
+
+                                                                                      95%         
+                      Statistic                              Value       ASE   Confidence Limits  
+                      ----------------------------------------------------------------------------
+                      Gamma                                 0.1233    0.1824    -0.2341     0.4808
+                      Kendall's Tau-b                       0.0709    0.1055    -0.1358     0.2777
+                      Stuart's Tau-c                        0.0813    0.1209    -0.1556     0.3181
+                      Somers' D C|R                         0.0609    0.0906    -0.1167     0.2386
+                      Somers' D R|C                         0.0825    0.1227    -0.1580     0.3231
+                      Pearson Correlation                   0.0755    0.1118    -0.1437     0.2946
+                      Spearman Correlation                  0.0752    0.1119    -0.1440     0.2945
+                      Lambda Asymmetric C|R                 0.0000    0.1457     0.0000     0.2855
+                      Lambda Asymmetric R|C                 0.0377    0.0907     0.0000     0.2155
+                      Lambda Symmetric                      0.0227    0.0983     0.0000     0.2154
+                      Uncertainty Coefficient C|R           0.0056    0.0142     0.0000     0.0335
+                      Uncertainty Coefficient R|C           0.0035    0.0089     0.0000     0.0209
+                      Uncertainty Coefficient Symmetric     0.0043    0.0109     0.0000     0.0257
+
+                                                    Sample Size = 80
+

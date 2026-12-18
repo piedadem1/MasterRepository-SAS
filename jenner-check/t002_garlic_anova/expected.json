@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T04:31:55.094429Z",
+  "_captured_run_id": "r_3ba03683ea424081afd4442e8acb11a8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set STAT1.GARLIC has 32 observations and 2 variables.",
+    "NOTE: PROCEDURE MEANS used (Total process time):",
+    "NOTE: PROCEDURE SGPLOT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_garlic_anova",
+  "source_file": "Bulb Weight Differences across Fertilizers.sas",
+  "source_blob_sha": "7ac5362b5b3bf4452beea0528b107d217ab9fd92",
+  "source_commit": "3cad022c0c9c1b1669ba1ad89bcbf6aac95162d7",
+  "notes": "Original script appended unchanged after a short mock-data prelude standing in for the STAT1 course library."
+}

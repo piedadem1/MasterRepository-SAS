@@ -1,0 +1,74 @@
+                                     Descriptive Statistics of BulbWt by Fertilizer                                    1
+                                                                                   04:31 Friday, December 18, 2026
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : BulbWt
+
+                                 N
+                 Fertilizer    Obs     N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+                          1      8     8       0.2445000       0.0212132       0.2120000       0.2720000
+
+                          2      8     8       0.2540000       0.0200000       0.2240000       0.2840000
+
+                          3      8     8       0.2635000       0.0212132       0.2360000       0.2960000
+
+                          4      8     8       0.2817500       0.0226385       0.2480000       0.3080000
+               -----------------------------------------------------------------------------------------
+
+
+                                       One-Way ANOVA with Fertilizer as Predictor                                      2
+                                                                                   04:31 Friday, December 18, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information    
+
+                                             Class         Levels  Values  
+                                             ----------  --------  --------
+                                             Fertilizer         4  1 2 3 4 
+
+                                         Number of Observations Read        32
+                                         Number of Observations Used        32
+
+
+                                       One-Way ANOVA with Fertilizer as Predictor                                      3
+                                                                                   04:31 Friday, December 18, 2026
+
+                                                   The GLM Procedure
+                                               Dependent Variable: BulbWt                      
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   3  0.00606438   0.00202146      4.46    0.0111
+                         Error                  28  0.01268750   0.00045312                    
+                         Corrected Total        31  0.01875188                                 
+
+                                       R-Square  Coeff Var  Root MSE  BulbWt Mean
+                                       --------  ---------  --------  -----------
+                                       0.323401   8.157790  0.021287     0.260938
+
+                           Source            DF   Type I SS  Mean Square   F Value    Pr > F
+                           ----------  --------  ----------  -----------  --------  --------
+                           Fertilizer         3  0.00606438   0.00202146      4.46    0.0111
+
+                           Source            DF  Type III SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           Fertilizer         3   0.00606438   0.00202146      4.46    0.0111
+
+                                              Means for Effect: Fertilizer     
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         1          0.24450   0.02121         8
+                                         2          0.25400   0.02000         8
+                                         3          0.26350   0.02121         8
+                                         4          0.28175   0.02264         8
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          0.0938    0.9628
+

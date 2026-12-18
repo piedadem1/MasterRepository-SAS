@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_german_ttest",
+  "source_file": "German Grammar Training, Comparing Treatment to Control.sas",
+  "source_blob_sha": "6e9bfe674a871242b1afab9e0e977d44409680aa",
+  "source_commit": "3cad022c0c9c1b1669ba1ad89bcbf6aac95162d7",
+  "notes": "Original script appended unchanged after a short mock-data prelude standing in for the STAT1 course library."
+}

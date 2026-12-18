@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_bodyfat_regression",
+  "source_file": "Regression of % Body Fat on Weight.sas",
+  "source_blob_sha": "415178c5fb28edff6ec5015e6457975a15f3c1fe",
+  "source_commit": "3cad022c0c9c1b1669ba1ad89bcbf6aac95162d7",
+  "notes": "Original script appended unchanged after a short mock-data prelude standing in for the STAT1 course library."
+}

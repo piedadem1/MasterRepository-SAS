@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Mock stand-in for STAT1.safety (the course library is not in the repo): 80 deterministic rows */
+5          libname STAT1 ".";
+NOTE: Libref STAT1 was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_c66f629862e44533a7d4d9651faa888e
+6          data STAT1.safety;
+7              do i = 1 to 80;
+8                  Region = ifc(mod(i,3)=0, 'Asia', ifc(mod(i,3)=1, 'N America', 'Europe'));
+9                  Size = 1 + mod(floor(i/3), 3);
+10                 Type = ifc(mod(i,4)=0, 'Large', ifc(mod(i,4)=1, 'Small', 'Medium'));
+11                 Weight = round(2.0 + mod(i*7,13)/4, 0.01);
+12                 Unsafe = (mod(i*i + i, 7) < 3 + (Region = 'Asia'));
+13                 output;
+14             end;
+15             drop i;
+16         run;
+
+NOTE: The data set STAT1.SAFETY has 80 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         /*LOGISTIC MODEL 2 Unsafe equals Weight*/
+19         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+20         proc logistic data=STAT1.safety plots(only)=(effect oddsratio);
+21             class Region (param=ref ref='Asia')
+22                   Size (param=ref ref='3');
+23             model Unsafe(event='1')=Weight Region Size / clodds=pl;
+24             title 'LOGISTIC MODEL (2):Unsafe=Weight Region Size';
+25         run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.19 seconds
+      cpu time            0.18 seconds
+      
+
